@@ -5,3 +5,4 @@
 # DATABASE DESIGN 
 
 https://i.pinimg.com/1200x/c8/c4/9c/c8c49cce69af32bdcf6351b19e8397e9.jpg
+<img width="1199" height="1062" alt="image" src="https://github.com/user-attachments/assets/6da3459d-da05-4d56-8adf-4adc3c20a8bf" />
